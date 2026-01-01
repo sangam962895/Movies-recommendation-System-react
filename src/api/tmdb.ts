@@ -21,9 +21,12 @@
 import axios from 'axios';
 
 // API Configuration
-const TMDB_API_KEY = '76b64f689ed420b78b21d05a0b813306';
-const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
-const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p';
+// const TMDB_API_KEY = '76b64f689ed420b78b21d05a0b813306';
+// const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
+// const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p';
+export const TMDB_API_KEY = import.meta.env.VITE_TMDB_API_KEY;
+export const TMDB_BASE_URL = import.meta.env.VITE_TMDB_BASE_URL;
+export const TMDB_IMAGE_BASE = import.meta.env.VITE_TMDB_IMAGE_BASE;
 
 // ============================================
 // TYPE DEFINITIONS

@@ -1,31 +1,11 @@
-/**
- * OMDb API Client
- * 
- * Handles interactions with the Open Movie Database (OMDb) API.
- * OMDb is used as a supplementary data source for additional movie information.
- * 
- * Responsibilities:
- * - Fetch additional ratings (IMDb, Rotten Tomatoes, Metacritic)
- * - Get awards information
- * - Get detailed plot descriptions
- * - Get director and actor information
- * 
- * Why use OMDb alongside TMDB?
- * - OMDb provides Rotten Tomatoes and Metacritic scores
- * - More detailed awards information
- * - Different plot summaries (can be longer/more detailed)
- * 
- * Features:
- * - Response caching (10 minute TTL)
- * - Search by IMDb ID or title
- * - Rating parsing utilities
- */
 
 import axios from 'axios';
 
 // API Configuration
-const OMDB_API_KEY = 'e5577f27';
-const OMDB_BASE_URL = 'https://www.omdbapi.com';
+// const OMDB_API_KEY = 'e5577f27';
+// const OMDB_BASE_URL = 'https://www.omdbapi.com';
+export const OMDB_API_KEY = import.meta.env.VITE_OMDB_API_KEY;
+export const OMDB_BASE_URL = import.meta.env.VITE_OMDB_BASE_URL;
 
 // ============================================
 // TYPE DEFINITIONS
